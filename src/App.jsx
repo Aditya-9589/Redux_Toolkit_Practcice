@@ -1,12 +1,13 @@
 import React from 'react'
+import AddTodo from "./app/AddTodo"
+import Todos from "./app/Todos"
 
 const Redux = () => {
   return (
     <>
-    
-      <h1>Learning about Redux Toolkit</h1>
 
-      
+      <AddTodo />
+      <Todos />
 
     </>
   )
